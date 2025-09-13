@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Municipalidadcalama
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.1.
@@ -57,3 +58,7 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+=======
+# municipalidad-de-calama
+Esto es para mejorar la pagina de la municipalidad de calama
+>>>>>>> fafe9857053c80b8da2d6c29896f69842555d4aa
